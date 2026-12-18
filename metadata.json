@@ -1,0 +1,6 @@
+{
+  "name": "SBOM-SECURE",
+  "description": "Multi-ecosystem framework for typosquatting and dependency confusion detection, CycloneDX 1.6 SBOM generation, and AST-based static analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
